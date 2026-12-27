@@ -3,4 +3,8 @@ Main line 1
 Main line 2
 =======
 Feature line 1
+<<<<<<< HEAD
 >>>>>>> 0bec664 (Task9.1: Feature commit 1)
+=======
+Feature line 2
+>>>>>>> d323866 (Task9.1: Feature commit 2)
