@@ -1,2 +1,6 @@
 Main line 1
+<<<<<<< HEAD
 Main line 2
+=======
+Feature line 1
+>>>>>>> 0bec664 (Task9.1: Feature commit 1)
