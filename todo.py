@@ -2,7 +2,7 @@ tasks = []
 
 <<<<<<< HEAD
 def delete_task(index):
-    if True:
+    if 0 <= index < len(tasks):
         removed = tasks.pop(index)
         print(f"Deleted: {removed}")
 =======
